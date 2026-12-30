@@ -380,6 +380,9 @@ function workRow(
   const [a, b] = splitTitle(p.title);
   title.appendChild(el("span", undefined, a));
   if (b) title.appendChild(el("span", undefined, b));
+  const outcome = el("span", "work-row-outcome");
+  outcome.append(el("strong", undefined, `${p.outcome.label}:`), ` ${p.outcome.text}`);
+  title.appendChild(outcome);
   row.appendChild(title);
 
   row.appendChild(el("span", "work-row-meta", p.category));

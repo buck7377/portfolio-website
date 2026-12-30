@@ -64,6 +64,7 @@ function buildOverlay(p: WorkProject): HTMLElement {
     meta("Audience", p.audience),
     meta("Format", p.formats.join(" / ")),
     meta("Brief", p.description),
+    meta(p.outcome.label, p.outcome.text),
   );
   const actions = el("div", "pv-actions");
   if (hasLocalPages(p)) {

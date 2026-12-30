@@ -102,6 +102,19 @@ body.viewer-open .face-progress {
   line-height: 1.18;
 }
 
+.work-row-title .work-row-outcome {
+  margin-top: 3px;
+  font-size: clamp(13px, 0.95vw, 15px);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.35;
+  color: var(--meta-color);
+}
+
+.work-row:hover .work-row-title .work-row-outcome {
+  text-decoration: none;
+}
+
 .work-row-meta {
   font-size: clamp(12px, 0.95vw, 15px);
   letter-spacing: 0.08em;
